@@ -1,0 +1,35 @@
+name: Lectura diaria
+on:
+  schedule:
+    - cron: '43 9 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['*.mjs', 'pruebas/**', '.github/workflows/diario.yml']
+permissions:
+  contents: write
+  issues: write
+concurrency: lectura
+jobs:
+  lee:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: node --test pruebas/*.test.mjs
+      - run: node lee.mjs
+      - name: Guarda la lista
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add descuentos.json
+          git diff --cached --quiet || { git commit -qm "Descuentos al $(date -u +%F)"; git push -q; }
+      - name: Avisa lo que quedó en pausa
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          n=$(gh issue list --state open --search 'in:title "Descuentos por revisar"' --json number --jq '.[0].number // empty')
+          if [ -s aviso.md ]; then
+            { echo 'Estos descuentos no se muestran en la app hasta revisarlos:'; echo; cat aviso.md; } > cuerpo.md
+            if [ -n "$n" ]; then gh issue edit "$n" --body-file cuerpo.md; else gh issue create --title 'Descuentos por revisar' --body-file cuerpo.md; fi
+          elif [ -n "$n" ]; then gh issue close "$n" --comment 'La última lectura no dejó nada en pausa.'; fi

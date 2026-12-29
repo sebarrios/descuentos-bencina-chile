@@ -1,0 +1,506 @@
+{
+ "v": 1,
+ "visto": "2026-12-28",
+ "l": [
+  {
+   "id": "copec-automovil-club-socio-conductor",
+   "c": "Copec",
+   "e": "Automóvil Club",
+   "t": "Socio conductor",
+   "d": [
+    3
+   ],
+   "m": 50,
+   "mes": 10000,
+   "h": "2026-12-31",
+   "como": "Con el cupón de los miércoles en la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/automovil-club"
+  },
+  {
+   "id": "copec-bci-credito-bci",
+   "c": "Copec",
+   "e": "Bci",
+   "t": "Crédito Bci",
+   "d": [
+    4
+   ],
+   "m": 100,
+   "carga": 7000,
+   "h": "2026-12-31",
+   "como": "Actívalo antes en BciPlus+ y paga con la app Copec",
+   "dev": 1,
+   "u": "https://ww2.copec.cl/personas/promociones/banco-bci"
+  },
+  {
+   "id": "copec-bice-credito-limitless",
+   "c": "Copec",
+   "e": "BICE",
+   "t": "Crédito Limitless",
+   "d": [
+    7
+   ],
+   "m": 100,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/bice"
+  },
+  {
+   "id": "copec-caja-los-andes-afiliado",
+   "c": "Copec",
+   "e": "Caja Los Andes",
+   "t": "Afiliado",
+   "d": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "m": 15,
+   "h": "2026-12-31",
+   "como": "Con el código de la caja, en la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/caja-los-andes"
+  },
+  {
+   "id": "copec-coopeuch-debito-o-prepago-dale",
+   "c": "Copec",
+   "e": "Coopeuch",
+   "t": "Débito o prepago Dale",
+   "d": [
+    5
+   ],
+   "m": 100,
+   "mes": 8000,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Copec",
+   "dev": 1,
+   "fondo": 1,
+   "u": "https://ww2.copec.cl/personas/promociones/coopeuch"
+  },
+  {
+   "id": "copec-coopeuch-credito-coopeuch",
+   "c": "Copec",
+   "e": "Coopeuch",
+   "t": "Crédito Coopeuch",
+   "d": [
+    5
+   ],
+   "m": 200,
+   "mes": 8000,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Copec",
+   "dev": 1,
+   "fondo": 1,
+   "u": "https://ww2.copec.cl/personas/promociones/coopeuch"
+  },
+  {
+   "id": "copec-copec-pay-cuenta-digital",
+   "c": "Copec",
+   "e": "Copec Pay",
+   "t": "Cuenta digital",
+   "d": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "m": 10,
+   "h": "2026-12-31",
+   "como": "Pagando con Copec Pay en la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/copec-pay"
+  },
+  {
+   "id": "copec-lider-bci-lider-bci",
+   "c": "Copec",
+   "e": "Lider Bci",
+   "t": "Lider Bci",
+   "d": [
+    2
+   ],
+   "m": 100,
+   "usos": 2,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/disfruta-de-un-gran-beneficio"
+  },
+  {
+   "id": "copec-itau-credito-legend",
+   "c": "Copec",
+   "e": "Itaú",
+   "t": "Crédito Legend",
+   "d": [
+    2
+   ],
+   "m": 100,
+   "h": "2026-12-31",
+   "como": "Con el código que envía Itaú, en la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/itau"
+  },
+  {
+   "id": "copec-jumbo-prime-socio-prime",
+   "c": "Copec",
+   "e": "Jumbo Prime",
+   "t": "Socio Prime",
+   "d": [
+    1
+   ],
+   "m": 100,
+   "lt": 100,
+   "h": "2026-12-31",
+   "como": "Con el código de Jumbo Prime, en la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/jumbo-prime"
+  },
+  {
+   "id": "copec-mach-credito-machbank",
+   "c": "Copec",
+   "e": "MACH",
+   "t": "Crédito machbank",
+   "d": [
+    6
+   ],
+   "m": 100,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/mach"
+  },
+  {
+   "id": "copec-bancoestado-rutpay",
+   "c": "Copec",
+   "e": "BancoEstado",
+   "t": "Rutpay",
+   "d": [
+    2
+   ],
+   "m": 50,
+   "h": "2026-12-31",
+   "como": "Escaneando el código con Rutpay",
+   "u": "https://ww2.copec.cl/personas/promociones/rut-pay"
+  },
+  {
+   "id": "copec-santander-consumer-credito-automotriz",
+   "c": "Copec",
+   "e": "Santander Consumer",
+   "t": "Crédito automotriz",
+   "d": [
+    5,
+    6,
+    7
+   ],
+   "m": 100,
+   "lt": 70,
+   "h": "2026-12-31",
+   "como": "Con el código que llega por correo, en la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/santander-consumer"
+  },
+  {
+   "id": "copec-cencosud-scotiabank-mastercard-clasica-o-platinum",
+   "c": "Copec",
+   "e": "Cencosud Scotiabank",
+   "t": "Mastercard Clásica o Platinum",
+   "d": [
+    1
+   ],
+   "m": 50,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/tarjeta-cencosud-scotiabank-mastercard"
+  },
+  {
+   "id": "copec-cencosud-scotiabank-mastercard-black",
+   "c": "Copec",
+   "e": "Cencosud Scotiabank",
+   "t": "Mastercard Black",
+   "d": [
+    1
+   ],
+   "m": 100,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/tarjeta-cencosud-scotiabank-mastercard"
+  },
+  {
+   "id": "copec-banco-internacional-credito-mastercard",
+   "c": "Copec",
+   "e": "Banco Internacional",
+   "t": "Crédito Mastercard",
+   "d": [
+    2
+   ],
+   "m": 100,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Copec",
+   "u": "https://ww2.copec.cl/personas/promociones/tarjetas-banco-internacional"
+  },
+  {
+   "id": "copec-tenpo-tenpo-mastercard",
+   "c": "Copec",
+   "e": "Tenpo",
+   "t": "Tenpo Mastercard",
+   "d": [
+    5
+   ],
+   "m": 50,
+   "carga": 4000,
+   "usos": 2,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Copec",
+   "dev": 1,
+   "desde": 1,
+   "u": "https://ww2.copec.cl/personas/promociones/tenpo"
+  },
+  {
+   "id": "shell-banco-falabella-cmr",
+   "c": "Shell",
+   "e": "Banco Falabella",
+   "t": "CMR",
+   "d": [
+    3
+   ],
+   "m": 100,
+   "lt": 70,
+   "usos": 2,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Shell y su cupón",
+   "u": "https://www.bancofalabella.cl/descuentos/detalle/shell"
+  },
+  {
+   "id": "shell-scotiabank-credito-wealth-scotiasingular-o-singular-infinite",
+   "c": "Shell",
+   "e": "Scotiabank",
+   "t": "Crédito Wealth, ScotiaSingular o Singular Infinite",
+   "d": [
+    4
+   ],
+   "m": 200,
+   "lt": 40,
+   "usos": 2,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Shell",
+   "fondo": 1,
+   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
+  },
+  {
+   "id": "shell-scotiabank-credito-singular-signature-infinite-air-o-signature",
+   "c": "Shell",
+   "e": "Scotiabank",
+   "t": "Crédito Singular Signature, Infinite Air o Signature",
+   "d": [
+    4
+   ],
+   "m": 150,
+   "lt": 40,
+   "usos": 2,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Shell",
+   "fondo": 1,
+   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
+  },
+  {
+   "id": "shell-scotiabank-credito-mastercard-black-o-visa-business",
+   "c": "Shell",
+   "e": "Scotiabank",
+   "t": "Crédito Mastercard Black o Visa Business",
+   "d": [
+    4
+   ],
+   "m": 100,
+   "lt": 40,
+   "usos": 2,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Shell",
+   "fondo": 1,
+   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
+  },
+  {
+   "id": "shell-scotiabank-debito-gold-o-platinum",
+   "c": "Shell",
+   "e": "Scotiabank",
+   "t": "Débito, Gold o Platinum",
+   "d": [
+    4
+   ],
+   "m": 50,
+   "lt": 40,
+   "usos": 2,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Shell",
+   "fondo": 1,
+   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
+  },
+  {
+   "id": "aramco-consorcio-credito-consorcio",
+   "c": "Aramco",
+   "e": "Banco Consorcio",
+   "t": "Crédito Consorcio",
+   "d": [
+    1
+   ],
+   "m": 150,
+   "mes": 10000,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Aramco Estaciones",
+   "dev": 1,
+   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
+  },
+  {
+   "id": "aramco-hites-credito-hites-visa",
+   "c": "Aramco",
+   "e": "Hites",
+   "t": "Crédito Hites Visa",
+   "d": [
+    2
+   ],
+   "m": 200,
+   "mes": 10000,
+   "h": "2026-12-31",
+   "como": "Con la tarjeta o con la app Aramco Estaciones",
+   "dev": 1,
+   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
+  },
+  {
+   "id": "aramco-ripley-ripley-plus",
+   "c": "Aramco",
+   "e": "Banco Ripley",
+   "t": "Ripley Plus",
+   "d": [
+    3
+   ],
+   "m": 100,
+   "mes": 8000,
+   "h": "2026-12-31",
+   "como": "Con la tarjeta o con la app Aramco Estaciones",
+   "dev": 1,
+   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
+  },
+  {
+   "id": "aramco-ripley-ripley-silver",
+   "c": "Aramco",
+   "e": "Banco Ripley",
+   "t": "Ripley Silver",
+   "d": [
+    3
+   ],
+   "m": 125,
+   "mes": 8000,
+   "h": "2026-12-31",
+   "como": "Con la tarjeta o con la app Aramco Estaciones",
+   "dev": 1,
+   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
+  },
+  {
+   "id": "aramco-ripley-ripley-gold",
+   "c": "Aramco",
+   "e": "Banco Ripley",
+   "t": "Ripley Gold",
+   "d": [
+    3
+   ],
+   "m": 150,
+   "mes": 8000,
+   "h": "2026-12-31",
+   "como": "Con la tarjeta o con la app Aramco Estaciones",
+   "dev": 1,
+   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
+  },
+  {
+   "id": "aramco-abc-credito-abc-visa",
+   "c": "Aramco",
+   "e": "ABC",
+   "t": "Crédito ABC Visa",
+   "d": [
+    4
+   ],
+   "m": 150,
+   "mes": 10000,
+   "h": "2026-12-31",
+   "como": "Con la tarjeta o con la app Aramco Estaciones",
+   "dev": 1,
+   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
+  },
+  {
+   "id": "aramco-tenpo-tenpo-mastercard",
+   "c": "Aramco",
+   "e": "Tenpo",
+   "t": "Tenpo Mastercard",
+   "d": [
+    5
+   ],
+   "m": 50,
+   "carga": 4000,
+   "usos": 2,
+   "h": "2026-12-31",
+   "como": "Solo si te llegó la misión en la app de Tenpo. Pagando con la app Aramco Estaciones",
+   "dev": 1,
+   "desde": 1,
+   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
+  },
+  {
+   "id": "aramco-sbpay-credito-sbpay",
+   "c": "Aramco",
+   "e": "sbpay",
+   "t": "Crédito sbpay",
+   "d": [
+    6
+   ],
+   "m": 150,
+   "mes": 10000,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Aramco Estaciones. Con la tarjeta física son $100",
+   "dev": 1,
+   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
+  },
+  {
+   "id": "aramco-sbpay-credito-sbpay-prime",
+   "c": "Aramco",
+   "e": "sbpay",
+   "t": "Crédito sbpay Prime",
+   "d": [
+    5,
+    6,
+    7
+   ],
+   "m": 150,
+   "mes": 10000,
+   "h": "2026-12-31",
+   "como": "Pagando con la app Aramco Estaciones. Con la tarjeta física son $100",
+   "dev": 1,
+   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
+  },
+  {
+   "id": "aramco-spin-credito-spin-visa",
+   "c": "Aramco",
+   "e": "Spin",
+   "t": "Crédito Spin Visa",
+   "d": [
+    7
+   ],
+   "m": 150,
+   "mes": 10000,
+   "h": "2026-12-31",
+   "como": "Con la tarjeta o con la app Aramco Estaciones",
+   "dev": 1,
+   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
+  }
+ ],
+ "pausa": [
+  {
+   "pausa": "la ficha dice que rige hasta el 2026-12-31, pero su letra chica habla de noviembre de 2026",
+   "c": "Copec",
+   "e": "Scotiabank",
+   "t": "Crédito Gold o Platinum",
+   "u": "https://ww2.copec.cl/personas/promociones/scotiabank"
+  },
+  {
+   "pausa": "la ficha dice que rige hasta el 2026-12-31, pero su letra chica habla de noviembre de 2026",
+   "c": "Copec",
+   "e": "Scotiabank",
+   "t": "Crédito Singular Signature, Infinite Air o Signature",
+   "u": "https://ww2.copec.cl/personas/promociones/scotiabank"
+  }
+ ]
+}
