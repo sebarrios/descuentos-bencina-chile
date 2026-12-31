@@ -1,6 +1,6 @@
 {
  "v": 1,
- "visto": "2026-12-30",
+ "visto": "2026-12-31",
  "l": [
   {
    "id": "copec-automovil-club-socio-conductor",
@@ -342,7 +342,7 @@
    ],
    "m": 150,
    "mes": 10000,
-   "h": "2026-12-31",
+   "h": "2027-01-31",
    "como": "Pagando con la app Aramco Estaciones",
    "dev": 1,
    "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
@@ -357,7 +357,7 @@
    ],
    "m": 200,
    "mes": 10000,
-   "h": "2026-12-31",
+   "h": "2027-01-31",
    "como": "Con la tarjeta o con la app Aramco Estaciones",
    "dev": 1,
    "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
@@ -372,7 +372,7 @@
    ],
    "m": 100,
    "mes": 8000,
-   "h": "2026-12-31",
+   "h": "2027-01-31",
    "como": "Con la tarjeta o con la app Aramco Estaciones",
    "dev": 1,
    "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
@@ -387,7 +387,7 @@
    ],
    "m": 125,
    "mes": 8000,
-   "h": "2026-12-31",
+   "h": "2027-01-31",
    "como": "Con la tarjeta o con la app Aramco Estaciones",
    "dev": 1,
    "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
@@ -402,7 +402,7 @@
    ],
    "m": 150,
    "mes": 8000,
-   "h": "2026-12-31",
+   "h": "2027-01-31",
    "como": "Con la tarjeta o con la app Aramco Estaciones",
    "dev": 1,
    "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
@@ -417,7 +417,7 @@
    ],
    "m": 150,
    "mes": 10000,
-   "h": "2026-12-31",
+   "h": "2027-01-31",
    "como": "Con la tarjeta o con la app Aramco Estaciones",
    "dev": 1,
    "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
@@ -433,42 +433,10 @@
    "m": 50,
    "carga": 4000,
    "usos": 2,
-   "h": "2026-12-31",
+   "h": "2027-01-31",
    "como": "Solo si te llegó la misión en la app de Tenpo. Pagando con la app Aramco Estaciones",
    "dev": 1,
    "desde": 1,
-   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
-  },
-  {
-   "id": "aramco-sbpay-credito-sbpay",
-   "c": "Aramco",
-   "e": "sbpay",
-   "t": "Crédito sbpay",
-   "d": [
-    6
-   ],
-   "m": 150,
-   "mes": 10000,
-   "h": "2026-12-31",
-   "como": "Pagando con la app Aramco Estaciones. Con la tarjeta física son $100",
-   "dev": 1,
-   "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
-  },
-  {
-   "id": "aramco-sbpay-credito-sbpay-prime",
-   "c": "Aramco",
-   "e": "sbpay",
-   "t": "Crédito sbpay Prime",
-   "d": [
-    5,
-    6,
-    7
-   ],
-   "m": 150,
-   "mes": 10000,
-   "h": "2026-12-31",
-   "como": "Pagando con la app Aramco Estaciones. Con la tarjeta física son $100",
-   "dev": 1,
    "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
   },
   {
@@ -481,7 +449,7 @@
    ],
    "m": 150,
    "mes": 10000,
-   "h": "2026-12-31",
+   "h": "2027-01-31",
    "como": "Con la tarjeta o con la app Aramco Estaciones",
    "dev": 1,
    "u": "https://www.aramcoestaciones.cl/alianzas-y-beneficios"
