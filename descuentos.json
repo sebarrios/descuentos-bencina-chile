@@ -1,21 +1,7 @@
 {
  "v": 1,
- "visto": "2026-12-31",
+ "visto": "2027-01-01",
  "l": [
-  {
-   "id": "copec-automovil-club-socio-conductor",
-   "c": "Copec",
-   "e": "Automóvil Club",
-   "t": "Socio conductor",
-   "d": [
-    3
-   ],
-   "m": 50,
-   "mes": 10000,
-   "h": "2026-12-31",
-   "como": "Con el cupón de los miércoles en la app Copec",
-   "u": "https://ww2.copec.cl/personas/promociones/automovil-club"
-  },
   {
    "id": "copec-bci-credito-bci",
    "c": "Copec",
@@ -26,7 +12,7 @@
    ],
    "m": 100,
    "carga": 7000,
-   "h": "2026-12-31",
+   "h": "2027-02-01",
    "como": "Actívalo antes en BciPlus+ y paga con la app Copec",
    "dev": 1,
    "u": "https://ww2.copec.cl/personas/promociones/banco-bci"
@@ -40,7 +26,7 @@
     7
    ],
    "m": 100,
-   "h": "2026-12-31",
+   "h": "2027-02-01",
    "como": "Pagando con la app Copec",
    "u": "https://ww2.copec.cl/personas/promociones/bice"
   },
@@ -59,60 +45,9 @@
     7
    ],
    "m": 15,
-   "h": "2026-12-31",
+   "h": "2027-02-01",
    "como": "Con el código de la caja, en la app Copec",
    "u": "https://ww2.copec.cl/personas/promociones/caja-los-andes"
-  },
-  {
-   "id": "copec-coopeuch-debito-o-prepago-dale",
-   "c": "Copec",
-   "e": "Coopeuch",
-   "t": "Débito o prepago Dale",
-   "d": [
-    5
-   ],
-   "m": 100,
-   "mes": 8000,
-   "h": "2026-12-31",
-   "como": "Pagando con la app Copec",
-   "dev": 1,
-   "fondo": 1,
-   "u": "https://ww2.copec.cl/personas/promociones/coopeuch"
-  },
-  {
-   "id": "copec-coopeuch-credito-coopeuch",
-   "c": "Copec",
-   "e": "Coopeuch",
-   "t": "Crédito Coopeuch",
-   "d": [
-    5
-   ],
-   "m": 200,
-   "mes": 8000,
-   "h": "2026-12-31",
-   "como": "Pagando con la app Copec",
-   "dev": 1,
-   "fondo": 1,
-   "u": "https://ww2.copec.cl/personas/promociones/coopeuch"
-  },
-  {
-   "id": "copec-copec-pay-cuenta-digital",
-   "c": "Copec",
-   "e": "Copec Pay",
-   "t": "Cuenta digital",
-   "d": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "m": 10,
-   "h": "2026-12-31",
-   "como": "Pagando con Copec Pay en la app Copec",
-   "u": "https://ww2.copec.cl/personas/promociones/copec-pay"
   },
   {
    "id": "copec-lider-bci-lider-bci",
@@ -124,7 +59,7 @@
    ],
    "m": 100,
    "usos": 2,
-   "h": "2026-12-31",
+   "h": "2027-02-01",
    "como": "Pagando con la app Copec",
    "u": "https://ww2.copec.cl/personas/promociones/disfruta-de-un-gran-beneficio"
   },
@@ -137,49 +72,9 @@
     2
    ],
    "m": 100,
-   "h": "2026-12-31",
+   "h": "2027-02-01",
    "como": "Con el código que envía Itaú, en la app Copec",
    "u": "https://ww2.copec.cl/personas/promociones/itau"
-  },
-  {
-   "id": "copec-jumbo-prime-socio-prime",
-   "c": "Copec",
-   "e": "Jumbo Prime",
-   "t": "Socio Prime",
-   "d": [
-    1
-   ],
-   "m": 100,
-   "lt": 100,
-   "h": "2026-12-31",
-   "como": "Con el código de Jumbo Prime, en la app Copec",
-   "u": "https://ww2.copec.cl/personas/promociones/jumbo-prime"
-  },
-  {
-   "id": "copec-mach-credito-machbank",
-   "c": "Copec",
-   "e": "MACH",
-   "t": "Crédito machbank",
-   "d": [
-    6
-   ],
-   "m": 100,
-   "h": "2026-12-31",
-   "como": "Pagando con la app Copec",
-   "u": "https://ww2.copec.cl/personas/promociones/mach"
-  },
-  {
-   "id": "copec-bancoestado-rutpay",
-   "c": "Copec",
-   "e": "BancoEstado",
-   "t": "Rutpay",
-   "d": [
-    2
-   ],
-   "m": 50,
-   "h": "2026-12-31",
-   "como": "Escaneando el código con Rutpay",
-   "u": "https://ww2.copec.cl/personas/promociones/rut-pay"
   },
   {
    "id": "copec-santander-consumer-credito-automotriz",
@@ -193,7 +88,7 @@
    ],
    "m": 100,
    "lt": 70,
-   "h": "2026-12-31",
+   "h": "2027-02-01",
    "como": "Con el código que llega por correo, en la app Copec",
    "u": "https://ww2.copec.cl/personas/promociones/santander-consumer"
   },
@@ -206,7 +101,7 @@
     1
    ],
    "m": 50,
-   "h": "2026-12-31",
+   "h": "2027-02-01",
    "como": "Pagando con la app Copec",
    "u": "https://ww2.copec.cl/personas/promociones/tarjeta-cencosud-scotiabank-mastercard"
   },
@@ -219,7 +114,7 @@
     1
    ],
    "m": 100,
-   "h": "2026-12-31",
+   "h": "2027-02-01",
    "como": "Pagando con la app Copec",
    "u": "https://ww2.copec.cl/personas/promociones/tarjeta-cencosud-scotiabank-mastercard"
   },
@@ -232,7 +127,7 @@
     2
    ],
    "m": 100,
-   "h": "2026-12-31",
+   "h": "2027-02-01",
    "como": "Pagando con la app Copec",
    "u": "https://ww2.copec.cl/personas/promociones/tarjetas-banco-internacional"
   },
@@ -247,90 +142,11 @@
    "m": 50,
    "carga": 4000,
    "usos": 2,
-   "h": "2026-12-31",
+   "h": "2027-02-01",
    "como": "Pagando con la app Copec",
    "dev": 1,
    "desde": 1,
    "u": "https://ww2.copec.cl/personas/promociones/tenpo"
-  },
-  {
-   "id": "shell-banco-falabella-cmr",
-   "c": "Shell",
-   "e": "Banco Falabella",
-   "t": "CMR",
-   "d": [
-    3
-   ],
-   "m": 100,
-   "lt": 70,
-   "usos": 2,
-   "h": "2026-12-31",
-   "como": "Pagando con la app Shell y su cupón",
-   "u": "https://www.bancofalabella.cl/descuentos/detalle/shell"
-  },
-  {
-   "id": "shell-scotiabank-credito-wealth-scotiasingular-o-singular-infinite",
-   "c": "Shell",
-   "e": "Scotiabank",
-   "t": "Crédito Wealth, ScotiaSingular o Singular Infinite",
-   "d": [
-    4
-   ],
-   "m": 200,
-   "lt": 40,
-   "usos": 2,
-   "h": "2026-12-31",
-   "como": "Pagando con la app Shell",
-   "fondo": 1,
-   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
-  },
-  {
-   "id": "shell-scotiabank-credito-singular-signature-infinite-air-o-signature",
-   "c": "Shell",
-   "e": "Scotiabank",
-   "t": "Crédito Singular Signature, Infinite Air o Signature",
-   "d": [
-    4
-   ],
-   "m": 150,
-   "lt": 40,
-   "usos": 2,
-   "h": "2026-12-31",
-   "como": "Pagando con la app Shell",
-   "fondo": 1,
-   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
-  },
-  {
-   "id": "shell-scotiabank-credito-mastercard-black-o-visa-business",
-   "c": "Shell",
-   "e": "Scotiabank",
-   "t": "Crédito Mastercard Black o Visa Business",
-   "d": [
-    4
-   ],
-   "m": 100,
-   "lt": 40,
-   "usos": 2,
-   "h": "2026-12-31",
-   "como": "Pagando con la app Shell",
-   "fondo": 1,
-   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
-  },
-  {
-   "id": "shell-scotiabank-debito-gold-o-platinum",
-   "c": "Shell",
-   "e": "Scotiabank",
-   "t": "Débito, Gold o Platinum",
-   "d": [
-    4
-   ],
-   "m": 50,
-   "lt": 40,
-   "usos": 2,
-   "h": "2026-12-31",
-   "como": "Pagando con la app Shell",
-   "fondo": 1,
-   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
   },
   {
    "id": "aramco-consorcio-credito-consorcio",
@@ -457,18 +273,102 @@
  ],
  "pausa": [
   {
-   "pausa": "la ficha dice que rige hasta el 2026-12-31, pero su letra chica habla de noviembre de 2026",
+   "pausa": "la página dice que terminó el 2026-12-31",
+   "c": "Copec",
+   "e": "Automóvil Club",
+   "t": "Socio conductor",
+   "u": "https://ww2.copec.cl/personas/promociones/automovil-club"
+  },
+  {
+   "pausa": "la página dice que terminó el 2026-12-31",
+   "c": "Copec",
+   "e": "Coopeuch",
+   "t": "Débito o prepago Dale",
+   "u": "https://ww2.copec.cl/personas/promociones/coopeuch"
+  },
+  {
+   "pausa": "la página dice que terminó el 2026-12-31",
+   "c": "Copec",
+   "e": "Coopeuch",
+   "t": "Crédito Coopeuch",
+   "u": "https://ww2.copec.cl/personas/promociones/coopeuch"
+  },
+  {
+   "pausa": "la página dice que terminó el 2026-12-31",
+   "c": "Copec",
+   "e": "Copec Pay",
+   "t": "Cuenta digital",
+   "u": "https://ww2.copec.cl/personas/promociones/copec-pay"
+  },
+  {
+   "pausa": "la página dice que terminó el 2026-12-31",
+   "c": "Copec",
+   "e": "Jumbo Prime",
+   "t": "Socio Prime",
+   "u": "https://ww2.copec.cl/personas/promociones/jumbo-prime"
+  },
+  {
+   "pausa": "la página dice que terminó el 2026-12-31",
+   "c": "Copec",
+   "e": "MACH",
+   "t": "Crédito machbank",
+   "u": "https://ww2.copec.cl/personas/promociones/mach"
+  },
+  {
+   "pausa": "la página dice que terminó el 2026-12-31",
+   "c": "Copec",
+   "e": "BancoEstado",
+   "t": "Rutpay",
+   "u": "https://ww2.copec.cl/personas/promociones/rut-pay"
+  },
+  {
+   "pausa": "la ficha dice que rige hasta el 2027-02-01, pero su letra chica habla de noviembre de 2026",
    "c": "Copec",
    "e": "Scotiabank",
    "t": "Crédito Gold o Platinum",
    "u": "https://ww2.copec.cl/personas/promociones/scotiabank"
   },
   {
-   "pausa": "la ficha dice que rige hasta el 2026-12-31, pero su letra chica habla de noviembre de 2026",
+   "pausa": "la ficha dice que rige hasta el 2027-02-01, pero su letra chica habla de noviembre de 2026",
    "c": "Copec",
    "e": "Scotiabank",
    "t": "Crédito Singular Signature, Infinite Air o Signature",
    "u": "https://ww2.copec.cl/personas/promociones/scotiabank"
+  },
+  {
+   "pausa": "no encontré el monto por litro",
+   "c": "Shell",
+   "e": "Banco Falabella",
+   "t": "CMR",
+   "u": "https://www.bancofalabella.cl/descuentos/detalle/shell"
+  },
+  {
+   "pausa": "la página dice que terminó el 2026-12-31",
+   "c": "Shell",
+   "e": "Scotiabank",
+   "t": "Crédito Wealth, ScotiaSingular o Singular Infinite",
+   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
+  },
+  {
+   "pausa": "la página dice que terminó el 2026-12-31",
+   "c": "Shell",
+   "e": "Scotiabank",
+   "t": "Crédito Singular Signature, Infinite Air o Signature",
+   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
+  },
+  {
+   "pausa": "la página dice que terminó el 2026-12-31",
+   "c": "Shell",
+   "e": "Scotiabank",
+   "t": "Crédito Mastercard Black o Visa Business",
+   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
+  },
+  {
+   "pausa": "la página dice que terminó el 2026-12-31",
+   "c": "Shell",
+   "e": "Scotiabank",
+   "t": "Débito, Gold o Platinum",
+   "u": "https://www.scotiabankchile.cl/singular-by-scotiabank/beneficios/shell"
   }
  ]
 }
